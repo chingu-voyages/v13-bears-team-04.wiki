@@ -1,0 +1,27 @@
+***Note:** this only applies to code written in the `/client` folder*
+
+### Getting Started
+Refer to the Readme located in the `/client` folder for instructions
+
+### Framework? Framework! Framework.
+There are a couple frameworks we could use to get started: Gatsby, Create React App, NextJS. 
+- Gatsby doesn't fit with dynamic content like our Reddit clone will have, so that's out.
+- Not only does NextJS give us everything that CRA can, but they also offer performance improvements and SEO opportunities, so it seems like the obvious choice. 
+
+### Code Formatter
+If you don't know already, code formatters help keep code consistency across many developers. I've included a [Prettier](https://prettier.io/) file with many defaults set to override any formatters you might have running. If you're opposed to any of the settings, we can discuss changing them.
+
+### Folder Structure
+When our components start getting built, things will inevitability get a little messy. I've gone through a couple different structures on small and large projects, and found one I reallllly enjoy (*I like things clean and organized*). You can read the article explaining it [here]([https://medium.com/@Charles_Stover/optimal-file-structure-for-react-applications-f3e35ad0a145](https://medium.com/@Charles_Stover/optimal-file-structure-for-react-applications-f3e35ad0a145)) and see it in action in a past project of mine [here]([https://github.com/dastrong/ESLintheROK-front/tree/master/src/components](https://github.com/dastrong/ESLintheROK-front/tree/master/src/components)).
+
+### Coding Guide
+- Don't override the Prettier settings without consulting everyone.
+- Use comments, *when needed*. Use common sense when determining what actually needs them.
+	- `// Hello` 
+	- `/* World */`
+- When you have a bunch of `import` statements at the top of your component, do the following best practices:
+	- `import React from 'react'` - *at the top*
+	- `import` - *any other packages here (**alphabetically**)* 
+	  - *If you're importing more than 5 things above or below, add a space here*
+	- `import` - *reusable components here*
+	- `import` - *stylesheets here*
