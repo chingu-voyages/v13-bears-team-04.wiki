@@ -8,6 +8,16 @@ There are a couple frameworks we could use to get started: Gatsby, Create React 
 - Gatsby doesn't fit with dynamic content like our Reddit clone will have, so that's out.
 - Not only does NextJS give us everything that CRA can, but they also offer performance improvements and SEO opportunities, so it seems like the obvious choice. 
 
+### Icons
+I've added Font Awesome icons and the React component library to use them. If you need an icon, follow the two steps in `/utils/icons.js` and use them like [this](https://www.npmjs.com/package/react-fontawesome#examples).
+
+### SASS Styles
+I've added [SASS](https://sass-lang.com/). I've already added Reddit's color palette and their variables `ex) $orange` are available in any `.scss` file. You can see those in the `/sass/_variable.scss` file.
+
+We can add further variables as the project grows and looming decisions are made.
+
+Page styles should be kept in the `/styles` folder, whereas component specific styles should be kept next to them. 
+
 ### Code Formatter and Linting
 If you don't know already, code formatters help keep code consistency across many developers. I've included a [Prettier](https://prettier.io/) file with many defaults set to override any formatters you might have running. If you're opposed to any of the settings, we can discuss changing them.
 
